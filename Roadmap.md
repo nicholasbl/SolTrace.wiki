@@ -33,4 +33,4 @@
 - **Scripting UI**
 - **Geometry import (if we do it)**
 - **Material preview (with rays)**
-- **Batched Simulation - multiple sun positions with geometry orientation synchronization**
+- **Batched Simulation - multiple sun positions with geometry tracking**
